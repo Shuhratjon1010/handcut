@@ -144,21 +144,21 @@ BODY["index.html"] = (None, f"""<h1>HandCut: auto captions that land on the word
 <h2 id="faq">FAQ</h2>{faq_html(FAQ)}""", faq_ld(FAQ))
 
 AUTO_FAQ = [
- ("Are the auto captions accurate?", "Accuracy depends on audio quality, accent and language. HandCut uses Apple's on-device recognition; you can tap any word to correct it before export."),
- ("Do auto captions work offline?", "Transcription runs on your iPhone with no network fallback. If a language is not available offline on your iPhone, HandCut tells you before you start."),
+    ("Are the auto captions accurate?", "Accuracy depends on audio quality, accent and language. HandCut uses Apple's speech recognition; you can tap any word to correct it before export."),
+    ("Does caption availability vary?", "Caption availability varies by language and device."),
  ("Can I export the captions as a file?", "Yes. You can burn captions into the video or export an SRT file."),
 ] + FAQ[:2]
-BODY["auto-captions-app.html"] = (None, f"""<h1>An auto captions app for iPhone that times every word</h1>
-<p>Most people watch short video with the sound off. HandCut turns speech into captions on your iPhone, word by word, so the text appears exactly as each word is spoken.</p>
+BODY["auto-captions-app.html"] = (None, f"""<h1>An auto captions app for iPhone</h1>
+<p>Most people watch short video with the sound off. HandCut turns speech into captions on your iPhone, with editable text.</p>
 <p><strong>{OFFER_LINE}</strong></p>
 <h2>How HandCut's auto captions work</h2><ul>
-<li><strong>On-device transcription.</strong> Apple's speech recognition runs on your iPhone. Your audio is not uploaded.</li>
-<li><strong>Word timing.</strong> Each caption follows the timing of the spoken words, with karaoke-style highlighting.</li>
+<li><strong>Auto captions.</strong> Generate captions from speech and edit the text.</li>
+<li><strong>Word timing.</strong> Review caption timing and text before export.</li>
 <li><strong>Edit and style.</strong> Fix any word, change the look, and place captions anywhere on the frame.</li>
 <li><strong>Export.</strong> Burn captions into the video with no watermark, or export SRT.</li></ul>
 <h2>Who it is for</h2>
 <p>Coaches, course creators, realtors, podcasters and anyone talking to camera who wants captions without a desktop editor.</p>
-<h2>Languages</h2><p>Captions are built for English. Other languages work only where your iPhone's on-device speech model supports them, and the export screen lists the ones your iPhone has.</p>
+<h2>Languages</h2><p>Caption availability varies by language and device.</p>
 <h2>FAQ</h2>{faq_html(AUTO_FAQ)}""", faq_ld(AUTO_FAQ))
 
 SUB_STEPS = STEPS
