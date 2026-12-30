@@ -12,7 +12,7 @@ OG = BASE + "img/og-card.jpg"
 OG_ALT = "HandCut: auto captions for iPhone, on-device, no watermark, 4K export"
 SHOT = BASE + "img/screenshot-1.jpg"
 TODAY = "2026-11-18"
-OFFER_LINE = "Edit free. Export with Pro, a monthly subscription. Price shown in the app."
+OFFER_LINE = "Edit free. Export with Pro, a subscription. Price shown in the app."
 CSS = ("body{max-width:46rem;margin:0 auto;padding:0 1.2rem 2rem;font:17px/1.6 -apple-system,system-ui,sans-serif;color:#111}"
        "a{color:#6d28d9}a.b{display:inline-block;padding:.75rem 1.25rem;border-radius:.75rem;background:#6d28d9;color:#fff;text-decoration:none;font-weight:600}"
        ".banner{display:flex;align-items:center;gap:.8rem;padding:.7rem 0;border-bottom:1px solid #8883;margin-bottom:1.2rem}"
@@ -39,14 +39,14 @@ APP_LD = {
     "isAccessibleForFree": True,
     "description": ("Captions-first iPhone video editor. Word-by-word captions transcribed on your iPhone, "
                     "a real multi-clip timeline, 4K export and no watermark. Edit free; exporting needs a "
-                    "HandCut Pro monthly subscription, priced in the app."),
+                    "HandCut Pro subscription, priced in the app."),
     "featureList": ["Word-by-word auto captions transcribed on-device", "Karaoke-style word highlighting",
                     "Edit any caption word and restyle captions", "Burn captions into the video or export SRT",
                     "Multi-clip timeline with trim, split and reorder", "Picture-in-picture facecam bubble",
                     "Speed 0.25x to 4x", "Manual keyframes", "Export up to 4K, up to 60 fps", "No watermark",
                     "No account, no ads"],
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD",
-               "description": "Free to download and edit. Exporting needs a HandCut Pro monthly subscription; the price is shown in the app."},
+               "description": "Free to download and edit. Exporting needs a HandCut Pro subscription; the price is shown in the app."},
 }
 PAGES = [
   ("index.html","HandCut: auto captions video editor for iPhone, no watermark","Word-by-word auto captions made on your iPhone, a real timeline and 4K export with no watermark. Edit free; export with Pro."),
@@ -112,7 +112,7 @@ def steps_html(steps): return "<ol>" + "".join(f"<li>{html.escape(s)}</li>" for 
 
 FAQ = [
  ("Does HandCut add a watermark?", "No. HandCut never adds a watermark to any export."),
- ("Is HandCut free?", "HandCut is free to download and free to edit with. Exporting a video needs a HandCut Pro monthly subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app."),
+ ("Is HandCut free?", "HandCut is free to download and free to edit with. Exporting a video needs a HandCut Pro subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app."),
  ("Do I need an account?", "No. HandCut asks for no account and shows no ads."),
  ("How are captions made?", "Apple's on-device speech recognition transcribes your video on your iPhone, and HandCut times each caption to the spoken word. Audio is not uploaded."),
  ("Which languages are supported?", "Captions are built for English. Other languages work only where your iPhone's on-device speech model supports them; the export screen lists the ones your iPhone has. The app itself is in English."),
@@ -135,7 +135,7 @@ BODY["index.html"] = (None, f"""<h1>HandCut: auto captions that land on the word
 <li>A real editor: multi-clip timeline, trim, split, reorder, 14 transitions, 0.25x to 4x speed, music and voiceover mixer, manual keyframes, reframe to vertical, square or widescreen</li>
 <li>Export up to 4K, up to 60 fps, matching your footage</li></ul>
 <h2>Free vs Pro</h2>
-<p>Download and editing are free. Exporting needs HandCut Pro, a monthly subscription; the App Store price for your country is shown in the app before you buy. Pro also includes tools such as transcript editing (delete words to cut video), motion tracking, Smart Cutout, Auto-Reframe, denoise, Auto Match Look and version history. Existing purchases can be restored.</p>
+<p>Download and editing are free. Exporting needs HandCut Pro, a subscription; the App Store price for your country is shown in the app before you buy. Pro also includes tools such as transcript editing (delete words to cut video), motion tracking, Smart Cutout, Auto-Reframe, denoise, Auto Match Look and version history. Existing purchases can be restored.</p>
 <h2>Guides</h2><ul>
 <li><a href="auto-captions-app.html">Auto captions app for iPhone</a></li>
 <li><a href="add-subtitles-to-video-iphone.html">How to add subtitles to a video on iPhone</a></li>
@@ -176,7 +176,7 @@ BODY["add-subtitles-to-video-iphone.html"] = (None, f"""<h1>How to add subtitles
 
 NW_FAQ = [
  ("Does HandCut ever add a watermark?", "No. There is no watermark on any export, and no branded end clip."),
- ("Is it a free video editor?", "Editing is free: import, captions, timeline, styles and keyframes. Exporting needs a HandCut Pro monthly subscription; the price is shown in the app before you buy."),
+ ("Is it a free video editor?", "Editing is free: import, captions, timeline, styles and keyframes. Exporting needs a HandCut Pro subscription; the price is shown in the app before you buy."),
  ("What resolution can I export?", "Up to 4K, at up to 60 fps, following your footage."),
 ]
 BODY["video-editor-no-watermark.html"] = (None, f"""<h1>A video editor for iPhone with no watermark</h1>
@@ -189,7 +189,7 @@ BODY["video-editor-no-watermark.html"] = (None, f"""<h1>A video editor for iPhon
 <li>Music and voiceover tracks with a mixer; picture-in-picture facecam</li>
 <li>Export up to 4K, up to 60 fps, with no watermark</li></ul>
 <h2>Honest about the price</h2>
-<p>You can download HandCut and edit for free. Exporting needs HandCut Pro, a monthly subscription. The App Store price for your country is shown in the app before you buy, and you can cancel anytime in your Apple Account settings.</p>
+<p>You can download HandCut and edit for free. Exporting needs HandCut Pro, a subscription. The App Store price for your country is shown in the app before you buy, and you can cancel anytime in your Apple Account settings.</p>
 <h2>Privacy and languages</h2>
 <p>The App Store privacy label is Data Not Collected. Captions are built for English; other languages work only where your iPhone's on-device speech model is installed. The app interface is in English. See also the <a href="compare/free-video-editor-no-watermark-iphone/">longer no-watermark comparison</a> and the <a href="guides/">guides</a>.</p>
 <h2>FAQ</h2>{faq_html(NW_FAQ)}""", faq_ld(NW_FAQ))
@@ -214,7 +214,7 @@ BODY["vs-capcut.html"] = (None, """<h1>HandCut vs CapCut for captions</h1>
 <table><tr><th>Feature</th><th scope="col">HandCut</th><th scope="col">CapCut</th></tr>
 <tr><th scope="row">Watermark</th><td>None on any export</td><td>CapCut says exports are usually watermark-free, but many templates add a branded ending clip you delete by hand, and Pro templates need CapCut Pro to export without a watermark</td></tr>
 <tr><th scope="row">Captions</th><td>Word-by-word karaoke captions, transcribed on-device; burn in or export SRT</td><td>Auto captions built into a full editor</td></tr>
-<tr><th scope="row">Price</th><td>Edit free; exporting needs HandCut Pro, a monthly subscription priced in the app</td><td>See CapCut's current pricing</td></tr>
+<tr><th scope="row">Price</th><td>Edit free; exporting needs HandCut Pro, a subscription priced in the app</td><td>See CapCut's current pricing</td></tr>
 <tr><th scope="row">Platforms</th><td>iPhone only (iOS 17+)</td><td>Mobile app, desktop and online editor</td></tr>
 <tr><th scope="row">Account</th><td>None needed</td><td>See CapCut's current terms</td></tr></table>
 <p><small>CapCut details from CapCut's own help pages (capcut.com/help: remove-watermark-when-exporting-video, download-template-video-without-watermark, paid-template), checked 11 October 2026. CapCut features change; check their site for the latest. CapCut is a trademark of its owner; HandCut is not affiliated with it.</small></p>""", None)
@@ -234,7 +234,7 @@ BODY["compare/index.html"] = (None, """<h1>HandCut compared with other “auto c
 <li>On-device transcription; no account and no ads</li>
 <li>Picture-in-picture facecam bubble, multi-clip timeline, speed 0.25x to 4x, manual keyframes</li>
 <li>Export up to 4K with no watermark</li></ul>
-<h2>Price</h2><p>Free to download and to edit. Exporting needs HandCut Pro, a monthly subscription; the price is shown in the app. Existing purchases can be restored.</p>
+<h2>Price</h2><p>Free to download and to edit. Exporting needs HandCut Pro, a subscription; the price is shown in the app. Existing purchases can be restored.</p>
 <h2>Longer comparisons</h2>
 <ul>
 <li><a href="handcut-vs-capcut/">HandCut vs CapCut</a></li>
@@ -255,7 +255,7 @@ BODY["app.html"] = (None, f"""<h1>HandCut: Auto Captions Video</h1>
 <li>Picture-in-picture facecam bubble</li>
 <li>Multi-clip timeline, speed 0.25x to 4x, manual keyframes</li>
 <li>Export up to 4K, no watermark</li></ul>
-<h2>Plan</h2><p>Free to download and to edit. Exporting needs HandCut Pro, a monthly subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app.</p>
+<h2>Plan</h2><p>Free to download and to edit. Exporting needs HandCut Pro, a subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app.</p>
 <h2>Languages and privacy</h2>
 <p>Captions are built for English. Other languages work only where your iPhone's on-device speech model supports them; the export screen lists the ones your iPhone has. The app itself is in English. Transcription runs on the device, the App Store privacy label is Data Not Collected, and there is no account.</p>
 <h2>Get started</h2>
@@ -283,7 +283,7 @@ styles += f"<p>Caption styles are part of editing, which is free. Exporting need
 BODY["styles.html"] = (None, styles, None)
 
 SUPPORT_FAQ = [
- ("What is free, and what needs Pro?", "Downloading and editing are free. Exporting needs HandCut Pro, a monthly subscription; the App Store price for your country is shown in the app before you buy. Pro also adds tools such as transcript editing, motion tracking, Smart Cutout, Auto-Reframe, denoise, Auto Match Look and version history. If you had HandCut before the 4.3 update, you keep the editor you already had."),
+ ("What is free, and what needs Pro?", "Downloading and editing are free. Exporting needs HandCut Pro, a subscription; the App Store price for your country is shown in the app before you buy. Pro also adds tools such as transcript editing, motion tracking, Smart Cutout, Auto-Reframe, denoise, Auto Match Look and version history. If you had HandCut before the 4.3 update, you keep the editor you already had."),
  ("I already paid. How do I get Pro back?", "Tap Restore purchases in the app. Earlier subscriptions and lifetime purchases stay valid. Manage subscriptions in Settings, your name, Subscriptions."),
  ("Does HandCut add a watermark?", "No. Never, on any export."),
  ("Do captions work offline?", "Transcription runs on your iPhone using Apple's on-device speech recognition, with no network fallback. Captions are built for English; other languages work only where your iPhone's on-device speech model supports them. The export screen lists the languages your iPhone has, and HandCut says so before you start if a language is missing."),
