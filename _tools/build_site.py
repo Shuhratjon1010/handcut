@@ -49,7 +49,7 @@ APP_LD = {
                "description": "Free to download and edit. Exporting needs a HandCut Pro subscription; the price is shown in the app."},
 }
 PAGES = [
-  ("index.html","HandCut: auto captions video editor for iPhone, no watermark","Word-by-word auto captions made on your iPhone, a real timeline and 4K export with no watermark. Edit free; export with Pro."),
+  ("index.html","HandCut: auto captions video editor for iPhone","Generate editable captions, use a multi-clip timeline and export with HandCut Pro. Review caption text and timing before export."),
   ("auto-captions-app.html","Auto captions app for iPhone","An auto captions app for iPhone that generates editable captions. No account, no watermark. Edit free; export with Pro."),
   ("add-subtitles-to-video-iphone.html","How to add subtitles to a video on iPhone | HandCut","Add subtitles to any video on iPhone in a few taps: import, generate word-by-word subtitles on-device, fix words, style, export. No watermark."),
   ("video-editor-no-watermark.html","Video editor with no watermark for iPhone | HandCut","HandCut never adds a watermark. Edit free on iPhone with captions, timeline, keyframes and 4K; exporting needs a HandCut Pro subscription."),
