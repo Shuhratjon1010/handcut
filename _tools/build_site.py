@@ -114,8 +114,8 @@ FAQ = [
  ("Does HandCut add a watermark?", "No. HandCut never adds a watermark to any export."),
  ("Is HandCut free?", "HandCut is free to download and free to edit with. Exporting a video needs a HandCut Pro subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app."),
  ("Do I need an account?", "No. HandCut asks for no account and shows no ads."),
- ("How are captions made?", "Apple's on-device speech recognition transcribes your video on your iPhone, and HandCut times each caption to the spoken word. Audio is not uploaded."),
- ("Which languages are supported?", "Captions are built for English. Other languages work only where your iPhone's on-device speech model supports them; the export screen lists the ones your iPhone has. The app itself is in English."),
+ ("How are captions made?", "HandCut can generate editable captions from speech. Review the text and timing before export; availability varies by language and device."),
+ ("Which languages are supported?", "Caption language availability varies by language and device. The app interface is in English."),
  ("Is HandCut on Android?", "No. HandCut is iPhone only, iOS 17 or later."),
 ]
 STEPS = ["Install HandCut from the App Store and open it. No account is needed.",
@@ -125,8 +125,8 @@ STEPS = ["Install HandCut from the App Store and open it. No account is needed."
          "Tap Export. Captions are burned into the video, with no watermark. Exporting needs HandCut Pro; the price is shown in the app."]
 
 BODY = {}
-BODY["index.html"] = (None, f"""<h1>HandCut: auto captions that land on the word</h1>
-<p>HandCut is a captions-first video editor for iPhone. It transcribes your video on the device and times every caption to the spoken word. No account, no ads, and never a watermark.</p>
+BODY["index.html"] = (None, f"""<h1>HandCut: editable auto captions for iPhone</h1>
+<p>HandCut is a captions-first video editor for iPhone. It generates editable captions; review their text and timing before export. No account, no ads, and never a watermark.</p>
 <p><strong>{OFFER_LINE}</strong></p>
 <h2>What you get</h2><ul>
 <li>Word-by-word, karaoke-style auto captions; edit any word, restyle, move them anywhere on the frame</li>
@@ -257,7 +257,7 @@ BODY["app.html"] = (None, f"""<h1>HandCut: Auto Captions Video</h1>
 <li>Export up to 4K, no watermark</li></ul>
 <h2>Plan</h2><p>Free to download and to edit. Exporting needs HandCut Pro, a subscription; the price is shown in the app before you buy. Existing purchases can be restored in the app.</p>
 <h2>Languages and privacy</h2>
-<p>Captions are built for English. Other languages work only where your iPhone's on-device speech model supports them; the export screen lists the ones your iPhone has. The app itself is in English. Transcription runs on the device, the App Store privacy label is Data Not Collected, and there is no account.</p>
+<p>Caption language availability varies by language and device. The app interface is in English. Transcription runs on the device, the App Store privacy label is Data Not Collected, and there is no account.</p>
 <h2>Get started</h2>
 <p>Install HandCut from the App Store, pick a video from Photos, generate captions, fix any word, and export. There is no sign-up. You can burn the captions into the video or export an SRT file. Export goes up to 4K at up to 60 fps, with no watermark. For step-by-step help see <a href="how-to-add-captions-iphone.html">how to add captions</a>, <a href="auto-captions-app.html">auto captions</a>, the <a href="guides/">guides hub</a>, and <a href="support.html">support</a>.</p>""", None)
 
