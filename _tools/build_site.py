@@ -9,7 +9,7 @@ BASE = "https://shuhratjon1010.github.io/handcut/"
 APP = "https://apps.apple.com/app/id6762062166"
 ICON = BASE + "img/handcut-icon-512.jpg"
 OG = BASE + "img/og-card.jpg"
-OG_ALT = "HandCut: auto captions for iPhone, on-device, no watermark, 4K export"
+OG_ALT = "HandCut: auto captions for iPhone"
 SHOT = BASE + "img/screenshot-1.jpg"
 TODAY = "2026-11-18"
 OFFER_LINE = "Edit free. Export with Pro, a subscription. Price shown in the app."
@@ -37,10 +37,10 @@ APP_LD = {
     "publisher": {"@type": "Person", "name": "Daler Soliev"},
     "inLanguage": "en",
     "isAccessibleForFree": True,
-    "description": ("Captions-first iPhone video editor. Word-by-word captions transcribed on your iPhone, "
+    "description": ("Captions-first iPhone video editor. Editable auto captions, "
                     "a real multi-clip timeline, 4K export and no watermark. Edit free; exporting needs a "
                     "HandCut Pro subscription, priced in the app."),
-    "featureList": ["Word-by-word auto captions transcribed on-device", "Karaoke-style word highlighting",
+    "featureList": ["Editable auto captions", "Karaoke-style word highlighting",
                     "Edit any caption word and restyle captions", "Burn captions into the video or export SRT",
                     "Multi-clip timeline with trim, split and reorder", "Picture-in-picture facecam bubble",
                     "Speed 0.25x to 4x", "Manual keyframes", "Export up to 4K, up to 60 fps", "No watermark",
@@ -50,7 +50,7 @@ APP_LD = {
 }
 PAGES = [
   ("index.html","HandCut: auto captions video editor for iPhone, no watermark","Word-by-word auto captions made on your iPhone, a real timeline and 4K export with no watermark. Edit free; export with Pro."),
-  ("auto-captions-app.html","Auto captions app for iPhone, on-device","An auto captions app for iPhone that transcribes on the device and times every caption to the word. No account, no watermark. Edit free; export with Pro."),
+  ("auto-captions-app.html","Auto captions app for iPhone","An auto captions app for iPhone that generates editable captions. No account, no watermark. Edit free; export with Pro."),
   ("add-subtitles-to-video-iphone.html","How to add subtitles to a video on iPhone | HandCut","Add subtitles to any video on iPhone in a few taps: import, generate word-by-word subtitles on-device, fix words, style, export. No watermark."),
   ("video-editor-no-watermark.html","Video editor with no watermark for iPhone | HandCut","HandCut never adds a watermark. Edit free on iPhone with captions, timeline, keyframes and 4K; exporting needs a HandCut Pro subscription."),
   ("how-to-add-captions-iphone.html","How to add captions on iPhone, no watermark","Step by step: add word-by-word captions to a video on iPhone with HandCut and export with no watermark."),
